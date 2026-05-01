@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #f0f6fa 0%, #e9eff4 100%);
+    color: #0a2f3c;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 2rem 2rem 3rem;
+}
+
+/* Cabeçalho institucional */
+.hero {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 2rem 1.5rem 1.8rem;
+    border-radius: 2rem;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(3px);
+    box-shadow: 0 12px 28px -10px rgba(0, 25, 40, 0.08);
+    border: 1px solid rgba(50, 150, 165, 0.25);
+}
+
+.hero h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    background: linear-gradient(125deg, #0f4b5c, #1d7c8e, #2ca5b5);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 0.5rem;
+}
+
+.uni-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    background: #e3f0f3;
+    padding: 0.5rem 1.6rem;
+    border-radius: 60px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #0b6271;
+    margin: 0.7rem 0 0.6rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.uni-badge i {
+    font-size: 1rem;
+}
+
+.course-highlight {
+    background: #d9eef3;
+    border-radius: 30px;
+    padding: 0.3rem 1.2rem;
+    display: inline-block;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: #005f6b;
+}
+
+.hero p {
+    max-width: 820px;
+    margin: 1rem auto 0;
+    color: #1d5a6b;
+    font-weight: 500;
+    font-size: 1.05rem;
+}
+
+/* 3 modelos IaaS, PaaS, SaaS */
+.cloud-architecture {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    margin: 2.5rem 0 3.5rem;
+}
+
+.arch-card {
+    flex: 1;
+    min-width: 270px;
+    background: white;
+    border-radius: 1.8rem;
+    padding: 2rem 1.6rem;
+    box-shadow: 0 20px 30px -12px rgba(0, 45, 50, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid #cbe2e8;
+    text-align: center;
+}
+
+.arch-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 26px 34px -14px rgba(20, 90, 100, 0.2);
+    border-color: #8ecbd7;
+}
+
+.arch-icon {
+    font-size: 3.4rem;
+    margin-bottom: 1rem;
+}
+
+.arch-card.iaas .arch-icon {
+    color: #2c6e9e;
+}
+
+.arch-card.paas .arch-icon {
+    color: #1f8a6b;
+}
+
+.arch-card.saas .arch-icon {
+    color: #c5621a;
+}
+
+.arch-card h2 {
+    font-size: 1.9rem;
+    font-weight: 800;
+    margin-bottom: 0.2rem;
+}
+
+.arch-sub {
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #277c8a;
+    margin-bottom: 1rem;
+    border-bottom: 2px dashed #b8d3db;
+    display: inline-block;
+    padding-bottom: 0.3rem;
+}
+
+.arch-card p {
+    color: #2c5060;
+    margin-bottom: 1.2rem;
+    font-size: 0.94rem;
+    text-align: left;
+}
+
+.feature-list {
+    text-align: left;
+    list-style: none;
+    margin: 1rem 0 1.2rem;
+}
+
+.feature-list li {
+    margin-bottom: 0.65rem;
+    font-size: 0.88rem;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+.feature-list li i {
+    width: 1.3rem;
+    color: #2c9bae;
+}
+
+.examples-box {
+    background: #eef5f7;
+    border-radius: 1rem;
+    padding: 0.7rem 1rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-top: 1rem;
+    color: #136b7a;
+}
+
+/* Seção de estudos de caso com foco em redes e cloud */
+.case-studies {
+    margin: 3rem 0 2.5rem;
+}
+
+.section-title {
+    font-size: 1.9rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #134f5e;
+}
+
+.section-title:after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #2c9cad, #67c2b5);
+    margin: 0.6rem auto 0;
+    border-radius: 4px;
+}
+
+.cases-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.case-card {
+    background: white;
+    border-radius: 1.5rem;
+    width: 310px;
+    padding: 1.5rem;
+    transition: 0.2s;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+    border: 1px solid #cbe0e6;
+}
+
+.case-card:hover {
+    border-color: #8cbcc9;
+    box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.1);
+}
+
+.case-icon {
+    font-size: 2.3rem;
+    margin-bottom: 0.8rem;
+}
+
+.case-card h4 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+}
+
+.case-tag {
+    background: #e3f1f4;
+    border-radius: 30px;
+    padding: 0.2rem 1rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 0.7rem;
+    color: #186d7e;
+}
+
+/* conteúdo principal teórico - disciplina + redes de computadores */
+.main-content {
+    background: #ffffffec;
+    padding: 2.2rem 2.5rem;
+    border-radius: 2rem;
+    margin: 3rem 0 2rem;
+    border: 1px solid #d5e9ef;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.02);
+}
+
+.main-content h3 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #146c7c;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+.main-content p {
+    margin-bottom: 1.2rem;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #1f4e5e;
+}
+
+.highlight-info {
+    background: #ecf6f9;
+    border-left: 6px solid #289dad;
+    padding: 1rem 1.5rem;
+    border-radius: 1rem;
+    margin: 1.2rem 0;
+    font-weight: 500;
+}
+
+.network-focus {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    justify-content: space-between;
+}
+
+.net-item {
+    flex: 1;
+    background: #f6fcfd;
+    padding: 0.9rem;
+    border-radius: 1rem;
+    font-size: 0.85rem;
+    text-align: center;
+    font-weight: 600;
+    border: 1px solid #cce3e9;
+}
+
+footer {
+    margin-top: 3rem;
+    text-align: center;
+    padding: 1.5rem 0 0.8rem;
+    border-top: 1px solid #cde0e6;
+    font-size: 0.85rem;
+    color: #2c7888;
+}
+
+@media (max-width: 800px) {
+    .container {
+        padding: 1rem 1.2rem;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .main-content {
+        padding: 1.4rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 680px) {
+    .cloud-architecture {
+        flex-direction: column;
+    }
+
+    .cases-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .network-focus {
+        flex-direction: column;
+    }
+}
